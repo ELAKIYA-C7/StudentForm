@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Form</title>
+</head>
+<body>
+
+    <h2>Student Details Form</h2>
+
+    <form onsubmit="showData(event)">
+        <label>Name:</label><br>
+        <input type="text" id="name" required><br><br>
+
+        <label>Roll Number:</label><br>
+        <input type="text" id="rollno" required><br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+
+    <h3 id="output"></h3>
+
+    <script>
+        function showData(event) {
+            event.preventDefault(); // prevent page reload
+
+            let name = document.getElementById("name").value;
+            let roll = document.getElementById("rollno").value;
+
+            document.getElementById("output").innerHTML =
+                "Name: " + name + "<br>Roll No: " + roll;
+        }
+    </script>
+
+</body>
+</html>
